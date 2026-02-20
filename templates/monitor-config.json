@@ -1,0 +1,26 @@
+{
+  "your_name": "YourName",
+  "your_aliases": ["yourname", "your_username"],
+  "hours_back": 6,
+  "telegram": {
+    "session_path": "my_session",
+    "chats": {
+      "Team Chat": -1001234567890,
+      "Partner Group": -1009876543210,
+      "Key Contact": 123456789
+    }
+  },
+  "slack": {
+    "channels": {
+      "#general": "C0XXXXXXXXX",
+      "#engineering": "C0YYYYYYYYY",
+      "#partnerships": "C0ZZZZZZZZZ"
+    }
+  },
+  "priority_rules": {
+    "high": "Direct @mentions or your name referenced",
+    "medium": "Unanswered questions or active threads needing input",
+    "low": "General activity, FYI messages"
+  },
+  "report_output": "latest-scan.json"
+}
